@@ -1,0 +1,49 @@
+In order to verify dat-desktop  works as expected.
+
+---
+For each of supported OS, do:
+
+- [ ] macOS
+- [ ] ubuntu
+
+### todos
+
+#### downloading/installation
+- [ ] verify http://datproject.org/ has instructions to download the correct latest release
+- [ ] verify the nice 'disk image' designed background comes up when you open the .dmg
+- [ ] verify you can drag to applications folder and double click the app to open first try (no right click open)
+
+#### onboarding
+- [ ] welcome screen should show every time you open the app as long as you have no dats
+- [ ] make sure you can minimize, full screen, resize, and move the window
+- [ ] after clicking away welcome screen you should see an empty list with import dat and create new dat
+
+
+#### importing and creating dats
+- [ ] click *create new dat* and share a local folder, you should see a new item in the list
+- [ ] click *import dat* and see if starts to download dat://f34f99538702f3b55ea3b88c9e374fb72db0ca35903c2249aaa09280accc2062
+- [ ] the *progress bar* should correctly show how much progress you have downloaded
+- [ ] check that *network* (number of peers) is correct 
+- [ ] check that *title* is `Densho Names Registry`
+- [ ] check that *author* is `Densho Digital Repository`
+- [ ] restart the app and check everything is still in place
+
+#### working with dats
+- [ ] click the *link icon* and it should show a modal and copy the dat link to your clipboard on button click
+- [ ] click the *open in finder icon* and it should open the folder in Finder.app
+- [ ] click the *delete icon* and it should pop up a confirmation dialog to remove it
+- [ ] click the *cancel* button on the delete dialog and check if it cancels the dialog
+- [ ] click the *pause* button and verify all network activity halts
+- [ ] click the *resume* button and verify it is resumed completely
+
+#### advanced use cases
+- [ ] share a dat using Dat CLI and try to import it into the desktop
+- [ ] create new dat in desktop and clone it using Dat CLI
+- [ ] share dat on another machine using Dat Desktop and import it to your local desktop app
+- [ ] create new dat in local Dat Desktop and import it on Dat Desktop running on a remote machine
+
+#### app progress indicator
+- [ ] there is no progress indicator by default
+- [ ] while downloading dats, their cummulative progress set the app's progress indicator
+- [ ] having paused and unfinished dats in the list doesn't keep the progress indicator active
+- [ ] once all downloads finished, the progress indicator is cleared again
