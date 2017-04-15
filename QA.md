@@ -1,12 +1,12 @@
 In order to verify dat-desktop  works as expected.
 
 ---
-For each of supported OS, do:
+### todos
+
+For each of supported OS:
 
 - [ ] macOS
 - [ ] ubuntu
-
-### todos
 
 #### downloading/installation
 - [ ] verify http://datproject.org/ has instructions to download the correct latest release
