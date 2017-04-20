@@ -1,3 +1,5 @@
+Things to do before desktop release.
+
 - [] create preview release
 - [] QA preview release
 - [] write patch notes
