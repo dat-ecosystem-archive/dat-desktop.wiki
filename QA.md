@@ -16,7 +16,7 @@ For each of supported OS:
 #### onboarding
 - [ ] welcome screen should show every time you open the app as long as you have no dats
 - [ ] make sure you can minimize, full screen, resize, and move the window
-- [ ] after clicking away welcome screen you should see an empty list with import dat and create new dat
+- [ ] after clicking away welcome screen you should see an empty list with download and share folder
 
 
 #### importing and creating dats
