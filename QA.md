@@ -20,8 +20,8 @@ For each of supported OS:
 
 
 #### importing and creating dats
-- [ ] click *create new dat* and share a local folder, you should see a new item in the list
-- [ ] click *import dat* and see if starts to download dat://f34f99538702f3b55ea3b88c9e374fb72db0ca35903c2249aaa09280accc2062
+- [ ] click *share folder* and share a local folder, you should see a new item in the list
+- [ ] click *download* and see if starts to download dat://f34f99538702f3b55ea3b88c9e374fb72db0ca35903c2249aaa09280accc2062
 - [ ] the *progress bar* should correctly show how much progress you have downloaded
 - [ ] check that *network* (number of peers) is correct 
 - [ ] check that *title* is `Densho Names Registry`
