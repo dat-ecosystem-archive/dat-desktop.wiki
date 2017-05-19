@@ -29,6 +29,7 @@ For each of supported OS:
 - [ ] check that *author* is `Densho Digital Repository`
 - [ ] restart the app and check everything is still in place
 - [ ] try to download the same dat again and verify you see a warning modal
+- [ ] once the dat has finished downloading, there should be a notification
 
 #### working with dats
 - [ ] click the *link icon* and it should show a modal and copy the dat link to your clipboard on button click
