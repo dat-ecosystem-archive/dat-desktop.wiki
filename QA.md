@@ -38,6 +38,11 @@ For each of supported OS:
 - [ ] click the *cancel* button on the delete dialog and check if it cancels the dialog
 - [ ] click the *pause* button and verify all network activity halts
 - [ ] click the *resume* button and verify it is resumed completely
+- [ ] click the title of a non editable dat and nothing happens
+- [ ] click the title of an editable dat and you get an input field with the current title selected
+- [ ] clicking outside the input field or pressing ESC should dismiss it and not change the title
+- [ ] saving a new title should update the dat in the list
+- [ ] verify after a restart the title is still updated
 
 #### advanced use cases
 - [ ] share a dat using Dat CLI and try to import it into the desktop
