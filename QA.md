@@ -14,9 +14,9 @@ For each of supported OS:
 - [ ] verify you can drag to applications folder and double click the app to open first try (no right click open)
 
 #### onboarding
-- [ ] welcome screen should show every time you open the app as long as you have no dats
+- [ ] intro screen should show every time you open the app as long as you have no dats
 - [ ] make sure you can minimize, full screen, resize, and move the window
-- [ ] after clicking away welcome screen you should see an empty list with download and share folder
+- [ ] after clicking away intro screen you should see an empty list with download and share folder
 
 
 #### importing and creating dats
