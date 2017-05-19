@@ -23,7 +23,7 @@ For each of supported OS:
 - [ ] click *share folder* and share a local folder, you should see a new item in the list
 - [ ] the item's title should be the item's folder name
 - [ ] click *download* and see if starts to download - once you set the download location -
-dat://bec32c0c3d2458c4497fd4c2238ec0926f95bc18521bd60d6532ed8ea3f85822
+dat://64375abb733a62fa301b1f124427e825d292a6d3ba25a26c9d4303a7987bec65
 - [ ] the *progress bar* should correctly show how much progress you have downloaded
 - [ ] check that *network* (number of peers) is correct 
 - [ ] check that *title* is `Densho Names Registry`
