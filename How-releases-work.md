@@ -7,3 +7,9 @@ We run OSX and Linux on Travis, giving us the following assets:
 - `.dmg`: OSX main release
 - `.zip`: OSX release used by the auto updater
 - `.AppImage`: *nix compatible release
+
+The build is configured via the `"build"` property in our [`/package.json`](https://github.com/datproject/dat-desktop/blob/a792e34bc53579719feec805f2ffe550c66d2469/package.json#L79), where you can change settings like how the DMG should be built and what protocols the app listens to.
+
+## Signing
+
+Just a quick note about signing: The properly sign a release for OSX, you need to have an Apple Developer Account. There currently is [@juliangruber](https://github.com/juliangruber/)'s account information stored encrypted as a secret environment variable on Travis, which allows us to build. In case this license runs out, follow [this manual](https://github.com/electron-userland/electron-builder/wiki/Code-Signing) on how to update it to a new account.
