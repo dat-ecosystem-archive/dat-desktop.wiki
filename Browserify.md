@@ -2,11 +2,9 @@ Our [browserify](https://github.com/substack/node-browserify) setup unfortunatel
 
 ## Why even browserify?
 
-You might be asking yourself this, why even use browserify, when you can just run and mix browser and node code in the same process, with electron? We need it for sheetify, the css preprocesser that has a lot of neat features exposed in a straightforward interface. Just running everything through browserify though didn't work, as native modules aren't meant to be browserified. This is why we added a `post filter` that tells browserify to only touch our app code and no other node_module than sheetify.
+You might be asking yourself this, why even use browserify, when you can just run and mix browser and node code in the same process, with electron? We need it for sheetify, the css preprocesser that has a lot of neat features exposed in a straightforward interface. Just running everything through browserify though didn't work, as native modules aren't meant to be browserified. This is why we added a `postFilter` that tells browserify to only touch our app code and the node_module sheetify.
 
-## The code
-
-[lib/browserify.js](https://github.com/datproject/dat-desktop/blob/master/lib/browserify.js)
+## [The code](https://github.com/datproject/dat-desktop/blob/master/lib/browserify.js)
 
 ## Transforms
 
