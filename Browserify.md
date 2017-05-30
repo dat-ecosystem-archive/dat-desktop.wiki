@@ -4,9 +4,10 @@ Our [browserify](https://github.com/substack/node-browserify) setup unfortunatel
 
 ## Why even browserify?
 
-You might be asking yourself this, why even use browserify, when you can just run and mix browser and node code in the same process, with electron? We need it for sheetify, the css preprocesser that has a lot of neat features exposed in a straightforward interface. Just running everything through browserify though didn't work, as native modules aren't meant to be browserified. This is why we added a `postFilter` that tells browserify to only touch our app code and the node_module sheetify.
+You might be asking yourself: Why even use browserify when with Electron, you can just run and mix browser and node code in the same process? We need it for sheetify, the CSS preprocessor that comes with a lot of neat features exposed in a straightforward interface. Just running everything through browserify though didn’t work, as native modules aren’t meant to be browserified. This is why we added a `postFilter` that tells browserify to only touch our app code and the node_module sheetify.
 
-There was some extra trickery required with overriding `__dirname` and `__filename`, and hopefully this will never break..as I currently can't explain it myself either. If you look at the created `./bundle.js` however and see how paths are resolved, this should make sense.
+There was some extra trickery required with overriding `__dirname` and `__filename`, and hopefully this will never break …
+ as I currently can’t explain it myself either. If you look at the created `./bundle.js` however and see how paths are resolved, this should make sense.
 
 ## Transforms
 
@@ -16,7 +17,7 @@ This exposes `process.env` to browserify, as passed to electron itself. This let
 
 ### [sheetify](https://npmjs.org/package/sheetify)
 
-Sheetify is our css bundler. Check it out, it's pretty neat!
+Sheetify is our CSS bundler. Check it out, it’s pretty neat!
 
 ## Plugins
 
