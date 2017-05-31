@@ -53,6 +53,7 @@ For each of supported OS:
 - [ ] create new dat in desktop and clone it using Dat CLI
 - [ ] share dat on another machine using Dat Desktop and import it to your local desktop app
 - [ ] create new dat in local Dat Desktop and import it on Dat Desktop running on a remote machine
+- [ ] open a dat:// link and it should show the download screen
 
 #### app progress indicator
 - [ ] there is no progress indicator by default
