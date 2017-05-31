@@ -22,4 +22,4 @@ Just a quick note about signing: The properly sign a release for OSX, you need t
 
 ## Troubleshooting
 
-What if the builds fail, but you still want to release? Well first, you should fix the builds. But if that's not an option (like if there's just weird race conditions that only happen on the headless travis environment), just temporarily remove the test script from `.travis.yml`, and see a new build get uploaded.
+What if the builds fail, but you still want to release? Well first, you should fix the builds. But if that's not an option (like if there's just weird race conditions that only happen on the headless travis environment), try to hit `rebuild` until they pass. If that also doesn't work, temporarily remove the test script from `.travis.yml`, and now see a new build getting uploaded.
