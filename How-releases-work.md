@@ -19,3 +19,7 @@ The build is configured via the `"build"` property in our [`/package.json`](http
 ## Signing
 
 Just a quick note about signing: The properly sign a release for OSX, you need to have an Apple Developer Account. There currently is [@juliangruber](https://github.com/juliangruber/)'s account information stored encrypted as a secret environment variable on Travis, which allows us to build. In case this license runs out, follow [this manual](https://github.com/electron-userland/electron-builder/wiki/Code-Signing) on how to update it to a new account.
+
+## Troubleshooting
+
+What if the builds fail, but you still want to release? Well first, you should fix the builds. But if that's not an option (like if there's just weird race conditions that only happen on the headless travis environment), just temporarily remove the test script from `.travis.yml`, and see a new build get uploaded.
