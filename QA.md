@@ -26,7 +26,7 @@ For each of supported OS:
 - [ ] click *share folder* and share a local folder, you should see a new item in the list
 - [ ] the item's title should be the item's folder name
 - [ ] click *download*, enter dat://64375abb733a62fa301b1f124427e825d292a6d3ba25a26c9d4303a7987bec65 and press enter
-- [ ] verify it opened the download dialog and after some delay display's all the archive's info
+- [ ] verify it opened the download dialog and after some delay displays all the archive's info
 - [ ] click cancel and it should be dismissed
 - [ ] repeat the download process and click "download", you now should have a new dat in the list
 - [ ] there should have been a green highlight for a short period behind the dat
