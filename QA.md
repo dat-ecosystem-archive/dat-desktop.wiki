@@ -15,6 +15,9 @@ For each of supported OS:
 
 #### onboarding
 - [ ] intro screen should show every time you open the app as long as you have no dats
+- [ ] you can click through the whole intro
+- [ ] you can also press skip intro
+- [ ] you can also skip via pressing ESC
 - [ ] make sure you can minimize, full screen, resize, and move the window
 - [ ] after clicking away intro screen you should see an empty list with download and share folder
 
